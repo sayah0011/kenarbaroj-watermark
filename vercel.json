@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/watermark.py": {
+      "runtime": "python3.12"
+    }
+  }
+}
